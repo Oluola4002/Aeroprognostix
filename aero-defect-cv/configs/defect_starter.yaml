@@ -1,0 +1,11 @@
+# Starter dataset config for Roboflow Aircraft Dent&Crack (v5, 2 classes)
+# Preserves configs/defect.yaml for the full 6-class AeroPrognostix taxonomy.
+path: ./data
+train: images/train
+val: images/val
+test: images/test
+
+nc: 2
+names:
+  0: crack
+  1: dent

@@ -1,0 +1,26 @@
+# Python & virtual environments
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Datasets, model weights & training outputs
+data/
+**/data/
+datasets/
+**/datasets/
+runs/
+**/runs/
+*.pt
+*.onnx
+*.zip
+*.tar.gz
+
+# Editor & OS artifacts
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+﻿venv/
+__pycache__/
+*.pyc
+*.pyo
+data/
+datasets/
+runs/
+*.pt
+*.onnx
+*.zip
+*.tar.gz
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
+
